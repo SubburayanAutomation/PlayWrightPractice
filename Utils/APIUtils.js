@@ -19,11 +19,11 @@ export class APIUtils {
         const token = await this.Login({ request });
         const bookEventResponse = await request.post("https://api.eventhub.rahulshettyacademy.com/api/bookings", {
             data: {
-                customerEmail: "Boopalan@gmail.com",
+                customerEmail: "mvsrayan1@gmail.com",
                 customerName: "SubburayanVelusamy",
                 customerPhone: "8072129977",
                 eventId: 284,
-                quantity: 4
+                quantity: 1
             },
             headers: {
                 "content-type": "application/json",

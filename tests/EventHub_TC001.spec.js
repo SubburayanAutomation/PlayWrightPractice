@@ -19,7 +19,7 @@ test("Book event and verify it in My Bookings Page", async ({ browser }) => {
     const context = await browser.newContext();
     const page = await context.newPage();
     await page.goto("https://eventhub.rahulshettyacademy.com/");
-    await page.getByPlaceholder('you@email.com').fill("Boopalan@gmail.com");
+    await page.getByPlaceholder('you@email.com').fill("mvsrayan1@gmail.com");
     await page.locator("#password").fill("Boopalan@231996");
     await page.getByRole("button", { name: "Sign In" }).click();
     //2
@@ -40,6 +40,7 @@ test("Book event and verify it in My Bookings Page", async ({ browser }) => {
         console.log(price.replace(/[$,]/g, ""));
         if (title.toLowerCase() === eventTitle.toLowerCase() && price.replace(/[$,]/g, "") > eventPrice) {
             await allEventsLoc.nth(i).getByRole("link", { name: "Book Now" }).click();
+            break;
         }
     }
     //6
