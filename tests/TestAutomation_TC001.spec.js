@@ -34,3 +34,5 @@ test('CheckBox verification', async ({ page }) => {
     }
     await page.pause();
 })
+
+//added comment line end of this file
